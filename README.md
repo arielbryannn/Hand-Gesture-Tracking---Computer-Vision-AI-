@@ -1,1 +1,1 @@
-# Hand-Gesture-Tracking---Computer-Vision-AI-
+# Hand Gesture Tracking Computer Vision (AI)
